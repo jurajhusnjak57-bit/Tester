@@ -1,0 +1,51 @@
+body{
+	background-color:LightBlue;
+	background-image:url(500px-Velebit.jpg);
+	background-repeat:no-repeat;
+	background-size:1900px;
+}
+p, h1, h2{
+	font-family:cursive;
+}
+.suma1{
+	margin:auto;
+	text-align:center;
+	width:50%;
+	color:White;
+	padding:2px;
+	background-color:dodgerblue;
+	border:2px solid indigo;
+}
+.suma2{
+	margin:auto;
+	text-align:justify;
+	width:90%;
+	background-color:DodgerBlue;
+	padding:2px;
+	color:white;
+	border:2px solid Indigo;
+	border-radius:30px;
+	font-size:14px;
+}
+.imgcenter{
+	border:2px;
+	margin:auto;
+	width:30%;
+}
+img{
+	border-radius:50px;
+}
+a{
+	color:white;
+}
+#navi{
+	margin:auto;
+	text-align:center;
+	width:10%;
+	background-color:Blue;
+	padding:2px;
+	color:white;
+	border:2px solid Indigo;
+	border-radius:30px;
+	font-size:14px;
+}
